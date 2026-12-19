@@ -1,5 +1,5 @@
 context:
-  version: "4.45.6"
+  version: "4.45.7"
 
 package:
   name: stencil-core
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@stencil/core/-/core-${{ version }}.tgz
-  sha256: 524dd8267f5908ae35e20c7f65e6101d0f24388a8685576600f99e9436af3873
+  sha256: 771aa425c1cecadc9e4a368a14a8233625b73b4c64320dbff8a3ac00402d184e
 
 build:
   number: 0
